@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/otp-generator/static/css/main.b75cced2.css",
+    "main.js": "/otp-generator/static/js/main.69507f68.js",
+    "static/js/453.d9858fb6.chunk.js": "/otp-generator/static/js/453.d9858fb6.chunk.js",
+    "index.html": "/otp-generator/index.html",
+    "main.b75cced2.css.map": "/otp-generator/static/css/main.b75cced2.css.map",
+    "main.69507f68.js.map": "/otp-generator/static/js/main.69507f68.js.map",
+    "453.d9858fb6.chunk.js.map": "/otp-generator/static/js/453.d9858fb6.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.b75cced2.css",
+    "static/js/main.69507f68.js"
+  ]
+}
